@@ -1,0 +1,3 @@
+{"id":"test-1","question":"What is the capital?","context":"The capital is Tokyo.","answers":["Tokyo"]}
+{"id":"test-2","question":"What animal is mentioned?","context":"A cat sleeps on the mat.","answers":["cat","A cat"]}
+{"id":"test-3","question":"What color?","context":"The car is blue.","answers":["blue"]}
