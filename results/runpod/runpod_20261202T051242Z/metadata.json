@@ -1,0 +1,40 @@
+{
+  "started_utc": "2026-12-02T05:12:42.321521+00:00",
+  "provider": "runpod",
+  "region": "US-MO-2",
+  "instance_type": "unknown",
+  "gpu_sku": "NVIDIA L4",
+  "gpu_count": 1,
+  "tenancy": "unknown",
+  "hourly_instance_cost_usd": 0,
+  "model": "Qwen/Qwen3-8B",
+  "model_revision": "unpinned-dev",
+  "runtime": "vllm",
+  "runtime_version": "unrecorded",
+  "client_endpoint": "http://127.0.0.1:8000/v1",
+  "protocol": "aicomputepilot-qa-v0.1",
+  "seed": 20261119,
+  "profiles": [
+    "short_qa",
+    "document_qa"
+  ],
+  "rates": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "repetitions": 3,
+  "duration_s": 300.0,
+  "max_requests": 1000,
+  "max_tokens": 96,
+  "max_inflight": 16,
+  "warmup_requests": 10,
+  "document_distractor_count": 2,
+  "traffic_arrivals": "Poisson process",
+  "cache_policy": "server default; must standardize externally",
+  "quality_note": "SQuAD normalized EM/F1; production quality checks remain separate",
+  "dataset_path": "data/squad_v1_validation_500.jsonl",
+  "dataset_sha256": "df0bb15c8db0de1857de771b07bfb3e8877d618cc2160e49ee0ac834a6d91ec8",
+  "dataset_examples": 500,
+  "local_gpu_info": "NVIDIA L4, 23034 MiB, 595.112.07, 72.00 W"
+}

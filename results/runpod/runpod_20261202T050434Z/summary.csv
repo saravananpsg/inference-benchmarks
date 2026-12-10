@@ -1,0 +1,2 @@
+run_id,profile,offered_rps,repetition,scheduled_requests,successes,failures,error_rate,elapsed_s,achieved_rps,p50_ttft_ms,p95_ttft_ms,p50_tpot_ms,p95_tpot_ms,p95_e2e_ms,output_tokens_total_known,token_count_coverage,qa_exact_match_pct,qa_token_f1_pct,output_tokens_per_s,notes
+20261202T050434Z-short_qa-rps0.2-rep1,short_qa,0.2,1,31,31,0,0.0,181.175,0.1711,153.129,197.4625,62.941,64.12049999999999,6277.188,2976,1.0,0.0,5.15,16.4261,Client-side timings. TPOT null if no exact usage metadata. Not statistically SLO-certified.
