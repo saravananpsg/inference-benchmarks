@@ -1,8 +1,9 @@
 # Inference Benchmarks: SQuAD provider-local benchmark
 
-**Run on a Linux GPU VM at each provider, not in Colab.** The load generator and vLLM server run on the **same provisioned GPU instance**; no public endpoint is required. This is an initial provider pilot, not SLO certification. **SQuAD JSONL is mandatory: no embedded QA, DOC or DOC_QA samples are used.**
+**Run on a Linux GPU VM at each provider** </b>
+The load generator and vLLM server run on the **same provisioned GPU instance**; no public endpoint is required. This is an initial provider pilot, not SLO certification. **SQuAD JSONL is mandatory: no embedded QA, DOC or DOC_QA samples are used.**
 
-Providers: CoreWeave, Nebius, Lambda, Crusoe, RunPod, Vast.ai. Use an Ubuntu-based GPU VM with working NVIDIA drivers, Python 3.10+, sufficient disk, and GPU access.
+**Providers**: CoreWeave, Nebius, Lambda, Crusoe, RunPod, Vast.ai. Use an Ubuntu-based GPU VM with working NVIDIA drivers, Python 3.10+, sufficient disk, and GPU access.
 
 ## 1. Clone and install benchmark client
 
