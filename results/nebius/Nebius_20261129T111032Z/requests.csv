@@ -1,0 +1,112 @@
+run_id,profile,offered_rps,request_id,request_start_offset_s,ok,ttft_ms,tpot_ms,e2e_ms,output_tokens,input_tokens,finish_reason,error,answer_text,reference_answer,qa_em,qa_f1
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56beae423aeaaa14008c91f5:5,6.0093,True,32.291,21.637,2087.787,96,121,length,,"<think>
+Okay, let's see. The question is asking who won the Super Bowl MVP. The context provided mentions that Denver linebacker Von Miller was named Super Bowl MVP. The answer should be the shortest possible span from the context.
+
+So, the key sentence here is: ""Denver linebacker Von Miller was named Super Bowl MVP..."" The answer is Von Miller. I need to make sure there's no other mention of MVP in the context. The rest talks about Newton being limited and the",Von Miller,0.0,0.05479452054794521
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56beb57b3aeaaa14008c927a:6,16.6447,True,42.453,21.648,2099.014,96,304,length,,"<think>
+Okay, let's see. The question is asking how many picks Peyton Manning threw in the season. The context provided mentions Manning's stats. Let me check the context again.
+
+The context says Manning finished the year with a career-low passer rating, throwing for 2,249 yards and nine touchdowns, with 17 interceptions. So, the key numbers here are nine touchdowns and 17 interceptions. Wait, the question is about ""picks,"" which",17,0.0,0.03278688524590164
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56beb6f23aeaaa14008c92a4:7,20.7688,True,35.259,21.635,2090.626,96,140,length,,"<think>
+Okay, let's see. The question is asking how many times Arizona turned the ball over in the NFC Championship. The context provided mentions that the Panthers played against the Arizona Cardinals in the NFC Championship Game and that they ""racking up 487 yards and forcing seven turnovers."" 
+
+Wait, the key here is to determine if the seven turnovers mentioned are from the Panthers or the Cardinals. The sentence says the Panthers ""forced seven turnovers."" So, when a team",seven,0.0,0.030303030303030307
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56beb86b3aeaaa14008c92bd:8,23.2823,True,34.675,21.637,2090.158,96,136,length,,"<think>
+Okay, let's see. The question is asking how old Peyton Manning was when he played in Super Bowl 50. I need to find the answer using the provided context.
+
+First, I'll check the context given. The context mentions that Peyton Manning was the oldest quarterback ever to play in a Super Bowl at age 39. It also mentions that John Elway was 38 when he played in Super Bowl XXXIII. 
+
+Wait, the key point",39,0.0,0.029411764705882353
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56bebad93aeaaa14008c92fd:9,30.8654,True,42.007,21.649,2098.64,96,280,length,,"<think>
+Okay, let's see. The question is asking about Elway's final game as the Denver quarterback. The context mentions that the Broncos last wore matching white jerseys and pants in the Super Bowl in Super Bowl XXXIII, which was Elway's last game as Denver QB. So the answer should be Super Bowl XXXIII. I need to make sure there's no other mention of his final game elsewhere. The context also talks about other Super Bowls, but the key",Super Bowl XXXIII,0.0,0.0821917808219178
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56bebbbf3aeaaa14008c9316:10,33.8093,True,35.906,22.835,2205.195,96,219,length,,"<think>
+Okay, let's see. The question is asking for the first Super Bowl that was branded with Roman numerals. The context provided mentions that the practice was established at Super Bowl V. So, Super Bowl V was when they started using Roman numerals. The answer should be Super Bowl V. Let me check the context again to make sure. Yes, it says ""a practice established at Super Bowl V."" So the first one was V. The answer is Super Bowl",Super Bowl V,0.0,0.08108108108108109
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56bec0353aeaaa14008c9350:11,33.8923,True,66.272,22.777,2230.06,96,135,length,,"<think>
+Okay, let's see. The question is asking who designed the ""50"" that the Super Bowl 50 champion receives. The context provided mentions that the ""50"" is designed by Tiffany & Co., just like the Lombardi Trophy. So the answer should be Tiffany & Co. I need to make sure there's no other information in the context that might suggest a different designer. The context clearly states that both the trophy and the ""50""",Tiffany & Co.,0.0,0.06451612903225806
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56bec6ac3aeaaa14008c9401:12,39.5509,True,33.377,21.634,2088.637,96,87,length,,"<think>
+Okay, let's see. The question is asking into what language Marlee Matlin translated the national anthem. The context provided says that she provided American Sign Language (ASL) translation. So, the answer should be American Sign Language. Wait, but the question is phrased as ""into what language,"" which might be a bit confusing. ASL is a language, so the answer is ASL. Let me make sure there's no other language mentioned.",American Sign Language,0.0,0.0909090909090909
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56bf28c73aeaaa14008c953a:13,61.4878,True,35.629,21.64,2091.412,96,201,length,,"<think>
+Okay, let's see. The question is asking how many NFL teams have had only one loss by the end of a regular season. The context provided mentions the Carolina Panthers as one of only ten teams to have completed a regular season with only one loss. So, the answer should be ten. Wait, but I need to make sure there's no other information in the context that might add to this. The rest of the context talks about the Broncos and Super Bowls",ten,0.0,0.027027027027027025
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56bf3a223aeaaa14008c9575:14,71.6375,True,33.4,21.634,2088.619,96,126,length,,"<think>
+Okay, let's see. The question is asking about the injury Thomas Davis suffered from repeatedly three times during his career. The context mentions that he had overcome three ACL tears. So the answer should be ACL tears. Wait, the question says ""repeatedly, for a total of three times,"" which matches the three ACL tears mentioned. The answer needs to be the shortest span from the context. The exact phrase is ""three ACL tears in his career."" So the",ACL tears,0.0,0.05797101449275362
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56bf555e3aeaaa14008c95d5:15,79.5272,True,35.585,21.637,2091.071,96,153,length,,"<think>
+Okay, let's see. The question is asking which government entity helped pay for the festivities beyond businesses and individuals. The context mentions that a professional fundraiser is helping find sponsors and donors, but they might need the city council's help. Then it says the city council has announced plans to set aside seed funding for the event.
+
+So, the key part here is ""city council"" because they are providing funding. The question specifies beyond businesses and individuals, so the answer should",city council,0.0,0.05405405405405406
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56bf6b303aeaaa14008c960b:16,92.8955,True,44.211,22.045,2138.509,96,378,length,,"<think>
+Okay, let's see. The question is asking for the record number of touchdowns Cam Newton has had. I need to look through the context provided to find the answer.
+
+Looking at the context, it mentions Cam Newton's season stats. It says he had a career-high and league-leading 45 total touchdowns, which includes 35 passing and 10 rushing. The question is about the record number, so I need to check if this 45 is",45,0.0,0.02985074626865672
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56bf6b303aeaaa14008c960e:17,94.3711,True,66.474,22.821,2234.43,96,376,length,,"<think>
+Okay, let's see. The question is asking about Jerricho Cotchery's position. I need to find the answer in the provided context.
+
+Looking through the context, there's a part that mentions the Panthers' key receivers. It lists several players: Greg Olsen, Ted Ginn, Jr., Jerricho Cotchery, Devin Funchess, and Corey Brown. The context says ""Other key receivers included veteran Jerricho Cotchery (",receivers,0.0,0.03636363636363636
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56d2045de7d4791d009025f5:18,94.7124,True,69.512,22.611,2217.575,96,193,length,,"<think>
+Okay, let's see. The question is asking how many times the Panthers have been in the Super Bowl. I need to look at the context provided.
+
+The context says that the Panthers finished the regular season with a 15-1 record and Cam Newton was named MVP. They defeated the Arizona Cardinals 49-15 in the NFC Championship Game and advanced to their second Super Bowl appearance since the franchise was founded in 1995. 
+
+So",2,0.0,0.03125
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56d601e41c85041400946ece:19,98.7806,True,32.39,22.57,2176.578,96,128,length,,"<think>
+Okay, let's see. The question is asking how many times Cam Newton was sacked in Super Bowl 50. I need to look at the context provided.
+
+The context says, ""Newton was limited by Denver's defense, which sacked him seven times and forced him into three turnovers, including a fumble which they recovered for a touchdown."" So the key part here is ""sacked him seven times."" That directly answers the question. The answer should be seven.",seven,0.0,0.028985507246376812
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56d6f3500d65d21400198290:20,99.4977,True,64.308,22.831,2233.267,96,316,length,,"<think>
+Okay, let's see. The question is asking how many interceptions the Panthers defense is credited with in 2015. I need to find the answer in the provided context.
+
+Looking through the context, the first sentence mentions that the Panthers defense gave up just 308 points, ranking sixth in the league. Then it says they ""leading the NFL in interceptions with 24"". Wait, that seems important. The key part here is ""leading the",24,0.0,0.031746031746031744
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56d703d10d65d214001982d8:21,100.6938,True,57.439,22.154,2162.079,96,127,length,,"<think>
+Okay, let's see. The question is asking how many years Thomas Davis had played in the league when he broke his arm during the NFC Championship game.
+
+Looking at the context provided: It says Thomas Davis is an 11-year veteran who had overcome three ACL tears. The key part here is ""11-year veteran."" The term ""veteran"" in sports usually refers to the number of years a player has been in the league. So if he's",11,0.0,0.0
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56d7096b0d65d214001982fd:22,105.0127,True,34.686,22.754,2196.311,96,173,length,,"<think>
+Okay, let's see. The question is asking in which draft Newton was the number one pick. The context provided mentions that Manning was the #1 selection of the 1998 NFL draft, and Newton was picked first in 2011. So the answer should be the 2011 NFL draft. I need to make sure there's no other mention of drafts here. The context also talks about the 2011 draft's",2011,0.0,0.03333333333333333
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56d70adc0d65d21400198312:23,105.2323,True,60.274,22.676,2214.519,96,248,length,,"<think>
+Okay, let's see. The question is asking what the NFL did to the playing field at Levi's Stadium before the Super Bowl. 
+
+Looking at the context provided, there's mention of concerns about the field's quality. During the inaugural season, the field had to be re-sodded multiple times. Then, in week 6 of the 2015 season, there was an incident with the turf collapsing. But the context also says that for Super",a new playing surface,0.0,0.03278688524590164
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56d7253b0d65d214001983d5:24,108.7808,True,31.227,21.638,2086.811,96,91,length,,"<think>
+Okay, let's see. The question is asking which actor provided sign language for the National Anthem at Superbowl 50. The context given mentions Lady Gaga performing the national anthem and Marlee Matlin providing ASL translation.
+
+First, I need to confirm if the context refers to Superbowl 50. Wait, the context doesn't explicitly mention Superbowl 50. It just says ""the national anthem"" without specifying the event. But",Marlee Matlin,0.0,0.06557377049180328
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56d729180d65d21400198427:25,118.2739,True,42.109,22.75,2203.396,96,264,length,,"<think>
+Okay, let's see. The question is asking who got a touchdown that made the score 10-7. I need to look through the context provided.
+
+The context mentions that after a punt from both teams, Carolina had a scoring drive. During that drive, Newton completed 4 of 4 passes and rushed twice. Then Jonathan Stewart finished the drive with a 1-yard touchdown run. This happened when the score was cut to 10-7 with",Jonathan Stewart,0.0,0.06153846153846154
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56d9895ddc89441400fdb50e:26,118.5433,True,60.603,22.679,2215.064,96,222,length,,"<think>
+Okay, let's see. The question is asking for the name of the NFL championship game. The context provided is about Super Bowl 50. The first sentence mentions that Super Bowl 50 was the game to determine the champion of the NFL for the 2015 season. The answer should be ""Super Bowl 50"" since that's the name given in the context. The user wants the shortest answer span, so just the name without any",Super Bowl,0.0,0.06557377049180328
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56d98db6dc89441400fdb554:27,124.8504,True,33.392,21.635,2088.739,96,93,length,,"<think>
+Okay, let's see. The question is asking for the name of the stadium where Super Bowl 50 was played. The context provided mentions three stadiums that were narrowed down: Mercedes-Benz Superdome in New Orleans, Sun Life Stadium in Miami, and Levi's Stadium in the San Francisco Bay Area.
+
+First, I need to recall which of these three hosted Super Bowl 50. Wait, Super Bowl 50 was actually held in 201",Levi's Stadium.,0.0,0.05882352941176471
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56d98f0ddc89441400fdb559:28,139.3046,True,35.735,21.639,2091.427,96,211,length,,"<think>
+Okay, let's see. The question is asking how many times the Sun Life Stadium has had Super Bowls prior to the events mentioned in the context.
+
+First, I need to check the context provided. The context says that the South Florida/Miami area has previously hosted the event 10 times, tied for the most with New Orleans. The most recent one was Super Bowl XLIV in 2010. 
+
+Wait, the Sun Life Stadium is in",10.,0.0,0.06153846153846154
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56d99c44dc89441400fdb5d9:29,150.1611,True,32.762,22.015,2124.198,96,310,length,,"<think>
+Okay, let's see. The question is asking who was the Broncos' leading rusher for the 2015 season. I need to look through the provided context to find the answer.
+
+Looking at the context, there's a section about the running backs. It mentions C. J. Anderson as the team's leading rusher with 863 yards and seven touchdowns. Then it also talks about Ronnie Hillman with 720 yards, five",C. J. Anderson,0.0,0.0967741935483871
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56d9a6b4dc89441400fdb6a1:30,151.589,True,59.154,21.966,2145.943,96,80,length,,"<think>
+Okay, let's see. The question is asking where the Panthers stayed at a hotel. The context provided mentions that the Panthers used the San Jose State practice facility and stayed at the San Jose Marriott. The Broncos, on the other hand, practiced at Stanford University and stayed at the Santa Clara Marriott.
+
+So, the key here is to focus on the Panthers. The context clearly states that they stayed at the San Jose Marriott. The Broncos' information is probably a distraction here",San Jose Marriott.,0.0,0.08571428571428572
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56d9b43edc89441400fdb700:31,161.0741,True,31.321,22.677,2185.601,96,154,length,,"<think>
+Okay, let's see. The question is asking about the cost of other Super Bowl events in the San Francisco area. The context provided mentions ""$2 million worth of other ancillary events."" So the answer should be directly from that sentence. The events listed include things like the week-long event at the Santa Clara Convention Center, the beer, wine, and food festival, and the pep rally. But the question is specifically about the cost, which is given as $2",$2 million,0.0,0.05797101449275362
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56d9b4ebdc89441400fdb70b:32,161.3709,True,65.051,22.61,2213.023,96,138,length,,"<think>
+Okay, let's see. The question is asking what bridge had a model at the Super Bowl Opening Night. The context provided mentions that the event featured an opening ceremony with player introductions on a replica of the Golden Gate Bridge. So the answer should be the Golden Gate Bridge. I need to make sure there's no other bridge mentioned. The context specifically says ""replica of the Golden Gate Bridge,"" so that's the one. The answer is straightforward here.
+</think>",Golden Gate Bridge.,0.0,0.08695652173913045
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56d9bf70dc89441400fdb77c:33,164.2687,True,34.508,21.638,2090.085,96,180,length,,"<think>
+Okay, let's see. The question is asking which movie company paid to have the next Jason Bourne movie ad shown during the Super Bowl.
+
+Looking at the context provided, there's a list of companies and the movies they paid for. Let me go through each one. 
+
+First, 20th Century Fox paid for Deadpool, X-Men: Apocalypse, Independence Day: Resurgence, and Eddie the Eagle. Then Lionsgate paid for Gods of Egypt. Paramount",Universal,0.0,0.0
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56d9c5e7dc89441400fdb7d8:34,171.8357,True,35.568,21.638,2091.158,96,201,length,,"<think>
+Okay, let's see. The question is asking which team had the first kickoff. The context provided starts with ""Denver took the opening kickoff..."" So right there, it says Denver was the team that took the first kickoff. The rest of the context talks about their plays and the game progression, but the answer is right there at the beginning. I need to make sure there's no other mention of another team having the kickoff. Let me scan through again. The rest",Denver,0.0,0.02857142857142857
+20261129T111032Z-short_qa-rps0.2-rep1,short_qa,0.2,56dde0ba66d3e219004dad76:35,175.1368,True,42.258,21.644,2098.411,96,264,length,,"<think>
+Okay, let's see. The question is asking who Rollo signed the treaty of Saint-Clair-sur-Epte with. I need to look at the context provided.
+
+The context mentions the treaty of Saint-Clair-sur-Epte between King Charles III of West Francia and Rollo. So the answer should be King Charles III of West Francia. Let me double-check. The context says ""the treaty of Saint-Clair-sur-Epte between King",King Charles III,0.0,0.10344827586206896
