@@ -1,0 +1,38 @@
+{
+  "started_utc": "2026-12-12T07:22:51.832853+00:00",
+  "provider": "runpod",
+  "region": "unknown",
+  "instance_type": "runpod-pod",
+  "gpu_sku": "L40S",
+  "gpu_count": 1,
+  "tenancy": "dedicated",
+  "hourly_instance_cost_usd": 1.09,
+  "model": "Qwen/Qwen3-8B",
+  "model_revision": "latest",
+  "runtime": "vllm",
+  "runtime_version": "vllm-0.33.0",
+  "thinking": "off",
+  "client_endpoint": "http://127.0.0.1:8000/v1",
+  "protocol": "aicomputepilot-squad-v0.3",
+  "seed": 20261119,
+  "profiles": [
+    "short_qa"
+  ],
+  "rates": [
+    0.2
+  ],
+  "repetitions": 1,
+  "duration_s": 180.0,
+  "max_requests": 40,
+  "max_tokens": 96,
+  "max_inflight": 16,
+  "warmup_requests": 5,
+  "document_distractor_count": 2,
+  "traffic_arrivals": "Poisson process",
+  "cache_policy": "server default; must standardize externally",
+  "quality_note": "EM/F1 over normally completed outputs; truncated output excluded",
+  "dataset_path": "/workspace/data/squad_v1_validation_500.jsonl",
+  "dataset_sha256": "df0bb15c8db0de1857de771b07bfb3e8877d618cc2160e49ee0ac834a6d91ec8",
+  "dataset_examples": 500,
+  "local_gpu_info": "NVIDIA L40S, 46068 MiB, 595.112.07, 350.00 W"
+}
